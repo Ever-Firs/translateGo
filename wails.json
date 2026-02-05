@@ -1,0 +1,10 @@
+{
+  "name": "GoTranslate",
+  "outputfilename": "GoTranslate",
+  "frontend:dev:watcher": "",
+  "frontend:dev:serverUrl": "",
+  "author": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  }
+}
